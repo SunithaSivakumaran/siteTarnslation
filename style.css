@@ -1,0 +1,33 @@
+body {
+  font-family: "Iskoola Pota", sans-serif;
+  top: 0 !important;
+}
+
+#google_translate_element {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  z-index: 9999;
+}
+
+.goog-te-banner-frame {
+    display: none !important;
+}
+
+.goog-te-menu-frame {
+    box-shadow: none !important;
+    border: none !important;
+}
+
+body {
+    top: 0px !important;
+}
+
+.goog-te-gadget {
+    font-size: 0px !important;
+}
+
+.goog-te-combo {
+    border: none !important;
+    outline: none !important;
+}
